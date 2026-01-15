@@ -1,0 +1,22 @@
+import featImg from "../assets/home-hero.jpg"; // Swap this easily
+
+export default function Home() {
+  return (
+    <div className="container">
+      <img 
+        className="img-feat" 
+        src={featImg} 
+        alt="Republic Polytechnic Students" 
+      />
+      <h1>Home</h1>
+      <p>
+        If you are excited by the latest technological advances and have a passion 
+        for problem-solving, join us at RP School of Infocomm (SOI). We will help 
+        you discover your hidden technical skills and nurture your creative digital dreams.
+      </p>
+      <p>
+        We offer six diploma programmes across a wide range of infocomm disciplines.
+      </p>
+    </div>
+  );
+}
